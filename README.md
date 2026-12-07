@@ -10,6 +10,11 @@ Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentada
 - [lab-administracion-sistemas](https://github.com/alexandra2404/lab-administracion-sistemas): prácticas de administración en Windows Server y Linux: Active Directory y GPO, Samba 4 como controlador de dominio, servicios y temporizadores con systemd, RAID 1 en Windows Server, monitorización con ELK y auditoría.
 - [automatizacion-sistemas](https://github.com/alexandra2404/automatizacion-sistemas): mis scripts de Bash y PowerShell para copias de seguridad, limpieza, control de disco y alertas, programados con cron y el Programador de tareas.
 
+### Redes
+
+- [administracion-redes](https://github.com/alexandra2404/administracion-redes): redes con Cisco Packet Tracer: direccionamiento IPv4, subnetting y VLSM, switches con SSH, VLAN, trunks, STP, seguridad de puerto y diagnóstico de fallos.
+- [servicios-red](https://github.com/alexandra2404/servicios-red): DHCP en Windows Server y en Ubuntu, Apache con HTTPS y casos de DNS.
+
 ### Proyectos en grupo
 
 - [proyecto-glacianova](https://github.com/alexandra2404/proyecto-glacianova): proyecto en grupo donde montamos la infraestructura de servidor de una empresa sobre Ubuntu Server: dominio con Samba, RAID 1, perfiles móviles, carpetas con permisos por departamento, DHCP, CUPS, Nagios y copias con rsync siguiendo la regla 3-2-1.
