@@ -9,6 +9,7 @@ Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentada
 
 - [pentesting-metasploitable](https://github.com/alexandra2404/pentesting-metasploitable): laboratorio de hacking ético contra Metasploitable 2 desde Kali: reconocimiento con Nmap, backdoor de vsftpd con Metasploit, Telnet frente a SSH en Wireshark y directorios expuestos en Apache, cada uno con su corrección.
 - [soc-analisis-logs](https://github.com/alexandra2404/soc-analisis-logs): la parte defensiva de esos ataques: revisión de auth.log, syslog y Apache para detectar fuerza bruta, escaneos y un acceso no autorizado, clasificación de incidentes, detección con un script de Python e informe del incidente.
+- [lab-infraestructura-segura](https://github.com/alexandra2404/lab-infraestructura-segura): cortafuegos y NAT con nftables, proxy Squid en alta disponibilidad con HAProxy y Keepalived, acceso remoto cifrado con SSH y una auditoría de una brecha de datos según el RGPD.
 
 ### Sistemas
 
@@ -28,7 +29,7 @@ Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentada
 
 ### Con qué he trabajado
 
-Windows Server, Active Directory, PowerShell, Bash, Linux (Ubuntu/Debian), Samba, systemd, Cisco IOS, DHCP, Apache, SSH, Kali, Nmap, Metasploit, Wireshark, nftables, Squid, HAProxy, Elasticsearch y Kibana, Packet Tracer, Python, MySQL y Git.
+Windows Server, Active Directory, PowerShell, Bash, Linux (Ubuntu/Debian), Samba, systemd, Cisco IOS, DHCP, Apache, SSH, Kali, Nmap, Metasploit, Wireshark, nftables, Squid, HAProxy, Keepalived, Elasticsearch y Kibana, Packet Tracer, Python, MySQL y Git.
 
 También hice el curso de Introducción a la Ciberseguridad de Cisco y un seminario de IA de IBM SkillsBuild.
 
