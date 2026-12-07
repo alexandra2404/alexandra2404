@@ -5,6 +5,10 @@ Estoy en 2.º de ASIR en Digitech (Barcelona) y me quiero especializar en cibers
 
 Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentadas a mi manera. Casi todo son laboratorios con máquinas virtuales: Windows Server, Ubuntu, Kali y Metasploitable.
 
+### Ciberseguridad
+
+- [pentesting-metasploitable](https://github.com/alexandra2404/pentesting-metasploitable): laboratorio de hacking ético contra Metasploitable 2 desde Kali: reconocimiento con Nmap, backdoor de vsftpd con Metasploit, Telnet frente a SSH en Wireshark y directorios expuestos en Apache, cada uno con su corrección.
+
 ### Sistemas
 
 - [lab-administracion-sistemas](https://github.com/alexandra2404/lab-administracion-sistemas): prácticas de administración en Windows Server y Linux: Active Directory y GPO, Samba 4 como controlador de dominio, servicios y temporizadores con systemd, RAID 1 en Windows Server, monitorización con ELK y auditoría.
