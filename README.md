@@ -27,6 +27,10 @@ Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentada
 - [proyecto-clinica-veterinaria](https://github.com/alexandra2404/proyecto-clinica-veterinaria): proyecto en grupo donde montamos la infraestructura de una clínica sobre Windows Server: RAID 1 con diskpart, Active Directory, GPO, carpetas con permisos por grupo, y una web con base de datos MySQL para pedir cita.
 - [proyecto-sant-jordi](https://github.com/alexandra2404/proyecto-sant-jordi): proyecto en grupo, una web para crear y compartir una rosa virtual de Sant Jordi, servida con Nginx en Docker.
 
+### Programación
+
+- [python-fundamentos](https://github.com/alexandra2404/python-fundamentos): mis primeros programas en Python: cifrado César, una calculadora con control de errores, un juego de adivinar el número y un cálculo de tiempo de música.
+
 ### Con qué he trabajado
 
 Windows Server, Active Directory, PowerShell, Bash, Linux (Ubuntu/Debian), Samba, systemd, Cisco IOS, DHCP, Apache, SSH, Kali, Nmap, Metasploit, Wireshark, nftables, Squid, HAProxy, Keepalived, Elasticsearch y Kibana, Packet Tracer, Python, MySQL y Git.
