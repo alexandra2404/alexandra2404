@@ -1,5 +1,5 @@
 
-## Hola, soy Carmen
+## Hola, soy Carmen Alexandra
 
 Estoy en 2.º de ASIR en Digitech (Barcelona) y me quiero especializar en ciberseguridad. Busco prácticas FCT.
 
