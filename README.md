@@ -5,6 +5,11 @@ Estoy en 2.º de ASIR en Digitech (Barcelona) y me quiero especializar en cibers
 
 Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentadas a mi manera. Casi todo son laboratorios con máquinas virtuales: Windows Server, Ubuntu, Kali y Metasploitable.
 
+### Sistemas
+
+- [lab-administracion-sistemas](https://github.com/alexandra2404/lab-administracion-sistemas): prácticas de administración en Windows Server y Linux: Active Directory y GPO, Samba 4 como controlador de dominio, servicios y temporizadores con systemd, RAID 1 en Windows Server, monitorización con ELK y auditoría.
+- [automatizacion-sistemas](https://github.com/alexandra2404/automatizacion-sistemas): mis scripts de Bash y PowerShell para copias de seguridad, limpieza, control de disco y alertas, programados con cron y el Programador de tareas.
+
 ### Proyectos en grupo
 
 - [proyecto-glacianova](https://github.com/alexandra2404/proyecto-glacianova): proyecto en grupo donde montamos la infraestructura de servidor de una empresa sobre Ubuntu Server: dominio con Samba, RAID 1, perfiles móviles, carpetas con permisos por departamento, DHCP, CUPS, Nagios y copias con rsync siguiendo la regla 3-2-1.
