@@ -23,6 +23,7 @@ Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentada
 
 ### Proyectos en grupo
 
+- [educonnect](https://github.com/alexandra2404/educonnect) (en desarrollo): proyecto intermodular de ASIR, un portal para gestionar incidencias, trámites y peticiones de ayuda confidenciales en un centro educativo, con Docker, Nginx, PostgreSQL y n8n, roles (RBAC) y enfoque Zero Trust.
 - [proyecto-glacianova](https://github.com/alexandra2404/proyecto-glacianova): proyecto en grupo donde montamos la infraestructura de servidor de una empresa sobre Ubuntu Server: dominio con Samba, RAID 1, perfiles móviles, carpetas con permisos por departamento, DHCP, CUPS, Nagios y copias con rsync siguiendo la regla 3-2-1.
 - [proyecto-clinica-veterinaria](https://github.com/alexandra2404/proyecto-clinica-veterinaria): proyecto en grupo donde montamos la infraestructura de una clínica sobre Windows Server: RAID 1 con diskpart, Active Directory, GPO, carpetas con permisos por grupo, y una web con base de datos MySQL para pedir cita.
 - [proyecto-sant-jordi](https://github.com/alexandra2404/proyecto-sant-jordi): proyecto en grupo, una web para crear y compartir una rosa virtual de Sant Jordi, servida con Nginx en Docker.
