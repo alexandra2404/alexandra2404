@@ -8,6 +8,7 @@ Aquí voy subiendo las prácticas del ciclo que más me han gustado, documentada
 ### Ciberseguridad
 
 - [pentesting-metasploitable](https://github.com/alexandra2404/pentesting-metasploitable): laboratorio de hacking ético contra Metasploitable 2 desde Kali: reconocimiento con Nmap, backdoor de vsftpd con Metasploit, Telnet frente a SSH en Wireshark y directorios expuestos en Apache, cada uno con su corrección.
+- [soc-analisis-logs](https://github.com/alexandra2404/soc-analisis-logs): la parte defensiva de esos ataques: revisión de auth.log, syslog y Apache para detectar fuerza bruta, escaneos y un acceso no autorizado, clasificación de incidentes, detección con un script de Python e informe del incidente.
 
 ### Sistemas
 
